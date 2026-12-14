@@ -1,0 +1,89 @@
+{
+  "entities": {
+    "FloorPlan": {
+      "title": "FloorPlan",
+      "description": "An architectural floor plan project with walls, openings, rooms, and furniture ready for 3D extrusion.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated owner UID matching the parent user document."
+        },
+        "name": {
+          "type": "string",
+          "description": "Human-readable title of the floor plan (1-80 characters)."
+        },
+        "unitSystem": {
+          "type": "string",
+          "enum": ["METRIC", "IMPERIAL"],
+          "description": "Display measurement unit system."
+        },
+        "wallHeightMeters": {
+          "type": "number",
+          "description": "Default 3D wall extrusion height in meters (1.5-6.0)."
+        },
+        "wallThicknessMeters": {
+          "type": "number",
+          "description": "Default wall thickness in meters (0.05-0.6)."
+        },
+        "floorThicknessMeters": {
+          "type": "number",
+          "description": "Floor slab extrusion thickness in meters (0.05-0.5)."
+        },
+        "gridSpacingMeters": {
+          "type": "number",
+          "description": "Canvas snapping grid spacing in meters (0.1-2.0)."
+        },
+        "walls": {
+          "type": "array",
+          "description": "Bounded list of wall segment maps (max 120)."
+        },
+        "openings": {
+          "type": "array",
+          "description": "Bounded list of door and window opening maps attached to walls (max 80)."
+        },
+        "furniture": {
+          "type": "array",
+          "description": "Bounded list of placed architectural furniture maps (max 100)."
+        },
+        "rooms": {
+          "type": "array",
+          "description": "Bounded list of room zone and flooring material maps (max 40)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp written via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last-modified timestamp written via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "name",
+        "unitSystem",
+        "wallHeightMeters",
+        "wallThicknessMeters",
+        "floorThicknessMeters",
+        "gridSpacingMeters",
+        "walls",
+        "openings",
+        "furniture",
+        "rooms",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/floor_plans/{planId}": {
+      "schema": {
+        "$ref": "#/entities/FloorPlan"
+      },
+      "description": "User-owned architectural floor plan projects isolated per authenticated UID."
+    }
+  }
+}

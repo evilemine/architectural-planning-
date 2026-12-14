@@ -1,0 +1,6 @@
+{
+  "name": "PlanCraft",
+  "description": "Architectural floor plan designer with touch drafting controls, interactive 3D preview, cloud project sync, and 3D mesh export (OBJ, STL, glTF).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">PlanCraft</string>
+    <string name="studio_tagline">Precision 2D floor plans extruded to 3D architecture</string>
+    <string name="projects_title">Studio Projects</string>
+    <string name="new_project">New Plan</string>
+    <string name="mode_2d">2D Draft</string>
+    <string name="mode_3d">3D View</string>
+    <string name="export_3d">Export 3D</string>
+    <string name="save_cloud">Save</string>
+    <string name="saved_cloud">Saved</string>
+    <string name="saving_cloud">Saving…</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="snap_grid">Snap</string>
+    <string name="tool_select">Select</string>
+    <string name="tool_wall">Wall</string>
+    <string name="tool_room">Room</string>
+    <string name="tool_door">Door</string>
+    <string name="tool_window">Window</string>
+    <string name="tool_furniture">Furniture</string>
+    <string name="tool_pan">Pan</string>
+    <string name="export_sheet_title">3D Architectural Export</string>
+    <string name="export_save_device">Save File to Device</string>
+    <string name="export_share">Share 3D File</string>
+    <string name="export_preview_code">Mesh Summary</string>
+    <string name="empty_projects_title">No Floor Plans Yet</string>
+    <string name="empty_projects_desc">Start from an architectural studio template or a blank blueprint grid.</string>
+</resources>
